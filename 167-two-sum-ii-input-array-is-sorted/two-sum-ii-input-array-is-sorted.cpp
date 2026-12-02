@@ -1,7 +1,6 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& numbers, int target) {
-        // sort(numbers.begin(),numbers.end());
         int i=0;
         int j=numbers.size() - 1;
         while(i<j){
